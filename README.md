@@ -162,7 +162,7 @@ Multi-service super app for a regional telecom operator, where I contributed to 
 
 | Aspect | Detail |
 | :--- | :--- |
-| **Role** | Junior iOS Developer — Wallet hub and core architecture |
+| **Role** | iOS Developer — Wallet hub and core architecture |
 | **Stack** | Swift · UIKit · MVVM · XCTest · Core Data |
 | **Scope** | Delivery, Pharmacy, Air Tickets, and Market services unified into one native experience |
 | **Architecture** | Migrated core screens to MVVM as part of a full refactor — removed duplicated logic and shrank the codebase |
@@ -291,7 +291,7 @@ Feature owner for payments in the **Oriyon 24** banking application, responsible
 
 <br/>
 
-### Junior iOS Developer &nbsp;·&nbsp; Megafon Tajikistan
+### iOS Developer &nbsp;·&nbsp; Megafon Tajikistan
 `Jul 2023 – Dec 2024` &nbsp;·&nbsp; `Dushanbe, Tajikistan`
 
 Contributed to the **Megafon Life** super app, focused on the Wallet hub and a company-wide architecture refactor.
